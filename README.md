@@ -9,5 +9,5 @@
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/homebrew/e7e5e4"><img src="https://cdn.simpleicons.org/homebrew/1c1917" alt="Homebrew" width="20" height="20"></picture> | `brew install --cask custom-domain-app/tap/customdomain` (macOS) |
 |---|---|
 
-The formula installs the [CustomDomain™ CLI](https://github.com/CUSTOM-DOMAIN-APP/customdomain-cli). Start with
+The cask installs the [CustomDomain™ CLI](https://github.com/CUSTOM-DOMAIN-APP/customdomain-cli). Start with
 `customdomain init` in your project.
