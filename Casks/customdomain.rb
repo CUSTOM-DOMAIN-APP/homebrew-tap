@@ -25,7 +25,7 @@ cask "customdomain" do
 
   name "customdomain"
   desc "Connect custom domains to your app from the terminal"
-  homepage "https://customdomain.ai"
+  homepage "https://customdomain.ai/"
 
   livecheck do
     skip "Auto-generated on release."
